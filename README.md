@@ -78,6 +78,7 @@ if (matched !== null) {
 - 📦 ohpm 包：[ohpm.openharmony.cn](https://ohpm.openharmony.cn/ohpm/#/pkg/detail?pkgName=brand-icons)
 - 🏠 源码仓库：[atomgit.com/huqi/harmony-brand-icons](https://atomgit.com/huqi/harmony-brand-icons)
 - 📝 更新日志：[CHANGELOG.md](CHANGELOG.md)
+- 🇨🇳 中文文档：[README_CN.md](README_CN.md)
 
 ## License & Attributions
 

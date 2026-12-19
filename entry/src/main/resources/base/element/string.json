@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "brand-icons demo"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "brand-icons demo"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "BrandIcons"
+    }
+  ]
+}
