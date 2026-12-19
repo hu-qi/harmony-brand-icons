@@ -1,0 +1,13 @@
+# Third-Party Open-Source Notices
+
+`@huqi/brand-icons` normalizes monochrome SVG vector paths (`viewBox="0 0 24 24"`, `fill="#000000"`, no `stroke`) from the following open-source projects for HarmonyOS ArkUI compatibility:
+
+1. **Lobe Icons (`@lobehub/icons-static-svg`)** — MIT License  
+   https://github.com/lobehub/lobe-icons  
+   AI & LLM marks: `openai`, `claude`, `gemini`, `deepseek`, `cursor`, `copilot`, `perplexity`, `midjourney`, `kimi`, `qwen`, `doubao`, `grok`.
+
+2. **Simple Icons (`simple-icons`)** — CC0 1.0 Universal (Public Domain Dedication)  
+   https://github.com/simple-icons/simple-icons  
+   Global media, developer, cloud, and payment marks: `huawei`, `wechat`, `alipay`, `apple`, `icloud`, `google`, `netflix`, `spotify`, `youtube`, `bilibili`, `notion`, `figma`, `github`, `vercel`, `linear`, `raycast`, `discord`, `1password`, `dropbox`, `playstation`, `steam`, `duolingo`.
+
+All trademarks remain the property of their respective owners and are included strictly for user-selected service identification.

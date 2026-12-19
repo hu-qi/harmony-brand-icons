@@ -1,0 +1,13 @@
+# Open-source HarmonyOS library & caches
+node_modules/
+oh_modules/
+build/
+.hvigor/
+.idea/
+*.har
+*.tgz
+*.p12
+*.p7b
+*.cer
+.DS_Store
+oh-package-lock.json5
