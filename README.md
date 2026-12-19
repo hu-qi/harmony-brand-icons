@@ -1,8 +1,14 @@
-# @huqi/brand-icons
+# brand-icons
+
+[![ohpm](https://img.shields.io/badge/ohpm-brand--icons-orange?logo=openharmony&logoColor=white)](https://ohpm.openharmony.cn/ohpm/#/pkg/detail?pkgName=brand-icons)
+[![version](https://img.shields.io/badge/version-1.0.0-blue)](https://ohpm.openharmony.cn/ohpm/#/pkg/detail?pkgName=brand-icons)
+[![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![HarmonyOS](https://img.shields.io/badge/HarmonyOS-26.0.0-red?logo=huawei&logoColor=white)](https://developer.harmonyos.com)
+[![AtomGit](https://img.shields.io/badge/AtomGit-huqi%2Fharmony--brand--icons-blue?logo=git&logoColor=white)](https://atomgit.com/huqi/harmony-brand-icons)
 
 Curated open-source **AI/LLM & Brand SVG Vector Icon Library** for HarmonyOS / OpenHarmony ArkUI (`.har`), extracted from `@lobehub/icons-static-svg` (MIT) and `simple-icons` (CC0-1.0) and normalized for ArkUI `Image().fillColor(...)` tinting.
 
-> Why this package? In HarmonyOS ArkUI, `Image().fillColor(...)` only tints SVG `fill` attributes—icons authored with `stroke="currentColor"` render solid black on real devices. Every SVG in `@huqi/brand-icons` is pre-normalized to pure filled `<path fill="#000000">` shapes (zero `stroke`).
+> Why this package? In HarmonyOS ArkUI, `Image().fillColor(...)` only tints SVG `fill` attributes — icons authored with `stroke="currentColor"` render solid black on real devices. Every SVG in `brand-icons` is pre-normalized to pure filled `<path fill="#000000">` shapes (zero `stroke`).
 
 ## Features
 
@@ -16,7 +22,9 @@ Curated open-source **AI/LLM & Brand SVG Vector Icon Library** for HarmonyOS / O
 ## Installation
 
 ```bash
-ohpm install @huqi/brand-icons
+ohpm install brand-icons
+# 或简写
+ohpm i brand-icons
 ```
 
 ## Quick Start
@@ -24,7 +32,7 @@ ohpm install @huqi/brand-icons
 ### 1. Drop-in `BrandBadge` Component
 
 ```ets
-import { BrandBadge } from '@huqi/brand-icons';
+import { BrandBadge } from 'brand-icons';
 
 @Entry
 @Component
@@ -42,7 +50,7 @@ struct DemoPage {
 ### 2. Programmatic Registry & Direct SVG Tinting
 
 ```ets
-import { BRAND_ICONS, BrandIconEntry, findBrandIcon, getBrandIconsByGroup, matchBrandIconByName } from '@huqi/brand-icons';
+import { BRAND_ICONS, BrandIconEntry, findBrandIcon, getBrandIconsByGroup, matchBrandIconByName } from 'brand-icons';
 
 const aiIcons: Array<BrandIconEntry> = getBrandIconsByGroup('ai');
 const matched: BrandIconEntry | null = matchBrandIconByName('DeepSeek API');
@@ -57,11 +65,19 @@ if (matched !== null) {
 
 ## API Reference
 
-- `BRAND_ICONS: Array<BrandIconEntry>` — Full list of 34 normalized icons.
-- `findBrandIcon(iconId: string): BrandIconEntry | null` — Exact lookup by ID (`"openai"`, `"claude"`, `"netflix"`, etc.).
-- `matchBrandIconByName(name: string): BrandIconEntry | null` — Case-insensitive keyword lookup (`"ChatGPT"`, `"微信"`, `"Cloud Drive"`, etc.).
-- `getBrandIconsByGroup(group: 'ai' | 'brand'): Array<BrandIconEntry>` — Filter AI/LLM vs. general brands.
-- `BrandBadge` — ArkUI `@Component` with `iconId`, `fallbackName`, `badgeColor`, `boxSize`, `cornerRadius`, `iconTint`.
+| 名称 | 类型 | 说明 |
+|---|---|---|
+| `BRAND_ICONS` | `Array<BrandIconEntry>` | 全量 34 个图标列表 |
+| `findBrandIcon(iconId)` | `BrandIconEntry \| null` | 按 ID 精确查找（如 `"openai"`、`"claude"`） |
+| `matchBrandIconByName(name)` | `BrandIconEntry \| null` | 关键词模糊匹配（如 `"ChatGPT"`、`"微信"`） |
+| `getBrandIconsByGroup(group)` | `Array<BrandIconEntry>` | 按分组筛选：`'ai'` 或 `'brand'` |
+| `BrandBadge` | `@Component` | 方形徽章组件，支持 `iconId`、`fallbackName`、`badgeColor`、`boxSize`、`cornerRadius`、`iconTint` |
+
+## Links
+
+- 📦 ohpm 包：[ohpm.openharmony.cn](https://ohpm.openharmony.cn/ohpm/#/pkg/detail?pkgName=brand-icons)
+- 🏠 源码仓库：[atomgit.com/huqi/harmony-brand-icons](https://atomgit.com/huqi/harmony-brand-icons)
+- 📝 更新日志：[CHANGELOG.md](CHANGELOG.md)
 
 ## License & Attributions
 

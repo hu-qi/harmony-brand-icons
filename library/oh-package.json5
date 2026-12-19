@@ -1,9 +1,12 @@
 {
-  "name": "@huqi/brand-icons",
+  "name": "brand-icons",
   "version": "1.0.0",
   "description": "Curated open-source monochrome SVG brand & AI/LLM icon HAR library for HarmonyOS ArkUI, with keyword auto-matching and BrandBadge component.",
   "main": "Index.ets",
-  "author": "huqi",
+  "author": {
+    "name": "huqi",
+    "url": "https://github.com/hu-qi"
+  },
   "license": "MIT",
   "homepage": "https://github.com/hu-qi/harmony-brand-icons",
   "repository": "https://github.com/hu-qi/harmony-brand-icons",

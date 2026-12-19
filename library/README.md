@@ -16,7 +16,9 @@ Curated open-source **AI/LLM & Brand SVG Vector Icon Library** for HarmonyOS / O
 ## Installation
 
 ```bash
-ohpm install @huqi/brand-icons
+ohpm install brand-icons
+# 或简写
+ohpm i brand-icons
 ```
 
 ## Quick Start
