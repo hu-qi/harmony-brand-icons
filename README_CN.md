@@ -33,6 +33,18 @@ ohpm install brand-icons
 ohpm i brand-icons
 ```
 
+> **当前状态**：`1.0.0` 已提交 OHPM，正在审核中，尚未能从仓库解析安装（`ohpm install brand-icons` 仍返回 404）。
+
+审核通过前可改为引用本地 HAR：
+
+```json5
+{
+  "dependencies": {
+    "brand-icons": "file:../harmony-brand-icons/library/build/default/outputs/default/library.har"
+  }
+}
+```
+
 ## 快速开始
 
 ### 1. 开箱即用的 `BrandBadge` 组件

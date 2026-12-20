@@ -1,8 +1,8 @@
-# @huqi/brand-icons
+# brand-icons
 
 Curated open-source **AI/LLM & Brand SVG Vector Icon Library** for HarmonyOS / OpenHarmony ArkUI (`.har`), extracted from `@lobehub/icons-static-svg` (MIT) and `simple-icons` (CC0-1.0) and normalized for ArkUI `Image().fillColor(...)` tinting.
 
-> Why this package? In HarmonyOS ArkUI, `Image().fillColor(...)` only tints SVG `fill` attributes—icons authored with `stroke="currentColor"` render solid black on real devices. Every SVG in `@huqi/brand-icons` is pre-normalized to pure filled `<path fill="#000000">` shapes (zero `stroke`).
+> Why this package? In HarmonyOS ArkUI, `Image().fillColor(...)` only tints SVG `fill` attributes—icons authored with `stroke="currentColor"` render solid black on real devices. Every SVG in `brand-icons` is pre-normalized to pure filled `<path fill="#000000">` shapes (zero `stroke`).
 
 ## Features
 
@@ -26,7 +26,7 @@ ohpm i brand-icons
 ### 1. Drop-in `BrandBadge` Component
 
 ```ets
-import { BrandBadge } from '@huqi/brand-icons';
+import { BrandBadge } from 'brand-icons';
 
 @Entry
 @Component
@@ -44,7 +44,7 @@ struct DemoPage {
 ### 2. Programmatic Registry & Direct SVG Tinting
 
 ```ets
-import { BRAND_ICONS, BrandIconEntry, findBrandIcon, getBrandIconsByGroup, matchBrandIconByName } from '@huqi/brand-icons';
+import { BRAND_ICONS, BrandIconEntry, findBrandIcon, getBrandIconsByGroup, matchBrandIconByName } from 'brand-icons';
 
 const aiIcons: Array<BrandIconEntry> = getBrandIconsByGroup('ai');
 const matched: BrandIconEntry | null = matchBrandIconByName('DeepSeek API');

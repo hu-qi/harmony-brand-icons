@@ -21,10 +21,22 @@ Curated open-source **AI/LLM & Brand SVG Vector Icon Library** for HarmonyOS / O
 
 ## Installation
 
+> **Status:** `1.0.0` has been submitted to OHPM and is currently **in review**. It is not yet resolvable from the registry — `ohpm install brand-icons` returns 404 until the review passes.
+
 ```bash
 ohpm install brand-icons
 # 或简写
 ohpm i brand-icons
+```
+
+Until then, reference the HAR directly from a local path or from the built `library/build/default/outputs/default/library.har`:
+
+```json5
+{
+  "dependencies": {
+    "brand-icons": "file:../harmony-brand-icons/library/build/default/outputs/default/library.har"
+  }
+}
 ```
 
 ## Quick Start
